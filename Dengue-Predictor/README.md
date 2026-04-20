@@ -113,6 +113,3 @@ No build step, no npm install, no backend required.
 
 ---
 
-## License
-
-This project is provided for educational and public health awareness purposes. Free to use, adapt, and redistribute with attribution.
